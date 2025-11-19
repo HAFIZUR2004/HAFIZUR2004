@@ -1,4 +1,11 @@
-<h1 align="center">Hi 👋, I'm HAFIZUR2004</h1>
+<!-- Profile Image -->
+![](https://i.ibb.co.com/m5K4K6Hy/Blue-Pink-Gradient-Modern-Web-Developer-Twitter-Header-1.png)
+<!-- Profile Image -->
+<p align="center">
+  <img src="https://i.ibb.co/m5K4K6Hy/Blue-Pink-Gradient-Modern-Web-Developer-Twitter-Header-1.png" alt="Hafizur2004" width="150" height="150" style="border-radius:50%;" />
+</p>
+
+<h1 align="center">Hi 👋, I'm HAFIZUR RAHMAN</h1>
 
 <!-- Typing Animation -->
 <p align="center">
